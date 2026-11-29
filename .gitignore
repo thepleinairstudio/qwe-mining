@@ -19,3 +19,5 @@ __pycache__/
 /QWE Mining.lua
 *.zip
 bak/
+android/monetloader/
+src/*.android*
