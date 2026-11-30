@@ -21,3 +21,9 @@ __pycache__/
 bak/
 android/monetloader/
 src/*.android*
+
+# Android и служебное — не в этом репо
+qwe_mining_core.android.src
+android/
+tools/
+promo/
